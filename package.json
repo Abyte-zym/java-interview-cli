@@ -1,0 +1,25 @@
+{
+  "name": "java-interview-cli",
+  "version": "1.0.0",
+  "description": "Java\u9762\u8bd5\u6bcf\u65e5\u4e00\u9898 \u00b7 \u7ec8\u7aef\u91cc\u7684\u9762\u8bd5\u5237\u9898\u5de5\u5177",
+  "main": "bin/cli.js",
+  "bin": {
+    "java-interview": "./bin/cli.js"
+  },
+  "scripts": {
+    "start": "node bin/cli.js"
+  },
+  "keywords": [
+    "java",
+    "interview",
+    "cli",
+    "career",
+    "job-search"
+  ],
+  "author": "Java\u9762\u8bd5\u7814\u7a76\u793e",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Abyte-zym/java-interview-cli"
+  }
+}
